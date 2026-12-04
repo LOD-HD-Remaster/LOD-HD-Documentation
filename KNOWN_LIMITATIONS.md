@@ -1,16 +1,23 @@
-# Known limitations and community beta QA
+# Known Limitations & Community Beta QA
 
-**Player HD Beta and HD Pose Studio both passed isolated local qualification on Windows x64.** Independent testing on other hardware and clean Windows systems remains unverified. The owner deferred those checks from publication gates to community beta QA. Please report your Windows build, CPU and graphics hardware, graphics driver, install path, tool versions and exact steps if you encounter a setup or startup issue.
+This is an initial **Community Beta** (Windows x64). Both **Player HD Beta** and **HD Pose Studio** passed isolated local qualification on Windows x64, while testing across diverse Windows setups, CPUs, GPUs, and drivers is intentionally part of **Community Beta QA**.
+
+If you hit a setup, startup, or rendering issue, please open a bug report with your Windows build, CPU/GPU, driver version, install path, and exact steps.
 
 ## Player HD Beta
 
-- Supported HD appearances cover the nine playable characters in the documented field and ordinary battle contexts. Dragoon forms, scripted native cinematics, experimental enemies and unsupported model variants remain outside that HD coverage.
-- Some movements, props, low-frequency transitions and animation poses retain the documented beta limitations. The full story and every hardware combination were outside local qualification.
-- The verified native-data profile is strict. Use the original NTSC-U disc inputs or an extraction that passes the same profile. Filesystem-link behavior that needs additional Windows privileges remains unverified on independent systems.
+- **Native fallbacks by design:** HD models cover the **9 playable characters** in supported overworld scenes and normal battles. **Dragoon forms**, **scripted native battle cinematics**, **enemies**, and certain unsupported story/costume variants intentionally fall back to native PS1 models.
+- **Rough animations & beta polish:** Some movements, transitions, and combat poses are still rough around the edges. You can fix and share individual battle animations using **HD Pose Studio** and install community `.animcorr.json` files directly into `state/corrections` (see [Player Correction Activation Guide](PLAYER_CORRECTION_ACTIVATION_GUIDE.md)).
+- **Strict retail data verification:** Setup verifies an exact NTSC-U version-5 retail profile (114,307 files). Use your own 4 original NTSC-U `.bin` disc images or a separately verified version-5 extraction.
+- **Native rollback:** Launching `Play Native.cmd` always restores unmodified native PS1 models and ignores all user animation corrections.
 
-## HD Pose Studio and Academy
+## HD Pose Studio & Live Game Authoring
 
-- Studio needs the separately supplied Kongol starter files on first launch. It uses a local browser for Academy Help and requires a writable extraction directory. The Windows app image is unsigned.
-- Academy v25 opens and runs offline. Some lessons refer to historical fixtures, separate development tools, or original game data supplied by the contributor. [Exercise setup](ACADEMY_PRACTICE.md)
-- Prepared rig and clip authoring was qualified locally. The separate library covers all 35 normal Additions by static mapping and prepared files. Native import and full live timeline handoff remain open. The ordinary Player launcher does not offer Live Game authoring. The existing supported V3 developer workflow can preview, restore and capture one pose. Dart V2 live preview/export and automatic full-timeline import require further work. The complete Addition and Live Game authoring workflows are publication acceptance gates.
-- Native calibration and in-game imported-model checks require their own development prerequisites. The desktop test record includes five skips for filesystem-link privileges and optional historical export fixtures.
+- **Starter assets required on first run:** Extract `M3-4B1_STUDIO_STARTER_ASSETS.zip` into the `HD Pose Studio.exe` folder before first launch. The Windows app image is unsigned.
+- **Local battle-clip generation (Option A):** Original-game-derived battle animation timelines (`.anim.json`) are not hosted as public downloads. Contributors generate all 350 prepared timelines locally from their own retail data using `ExportBattleAnimation` (see [Battle Clip Library Policy](https://github.com/LOD-HD-Remaster/LOD-HD-Assets/blob/main/BATTLE_CLIP_LIBRARY_POLICY.md)).
+- **Incomplete production-reference coverage:** Only three animations (Albert battle idle and Harpoon phases 1 & 2) have verified engine draw captures (`.production.anim.json`), which require an engine draw-capture session to reproduce. All other animations use verified **Native references**—Studio labels `Production capture` vs `Native reference` explicitly, and Native references can show a different initial weapon orientation than in-game carry.
+- **Live Observation vs. in-game overlays:** Studio's **Live Observation** viewport plays the prepared reference animation and intentionally excludes installed persistent corrections and temporary previews—always verify active corrections and previews in the game window.
+- **Dart V2 & bow characters (Shana / Miranda):**
+  - Dart uses a V2 battle rig; live sword/body editing, preview, and Play HD replay all work, though whole-key production sword capture is unavailable.
+  - Shana and Miranda support **body-joint corrections only**; their native bow placement and bowstring deformation are preserved automatically by the engine.
+- **Academy v25 + Live Game companion:** Academy v25 runs offline in your default browser; pressing **F1** on the Live Game tab opens the bundled M3-4B.2 Live Game contributor companion lesson.

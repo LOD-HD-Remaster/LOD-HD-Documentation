@@ -1,5 +1,8 @@
 # Install and play on Windows
 
+> **Which ZIP do I download?** Go to **[Severed-Chains-HD Releases](https://github.com/LOD-HD-Remaster/Severed-Chains-HD/releases)** and download **Player HD Beta** (`M3-4B2_FINAL_PLAYER_CANDIDATE.zip`, 438 MB). You do **not** need the source ZIP or Studio ZIP just to play.  
+> To install community battle animation fixes later, see [Player Correction Activation Guide](PLAYER_CORRECTION_ACTIVATION_GUIDE.md).
+
 ## Before setup
 
 - Use Windows x64, PowerShell 7 x64 (`pwsh.exe`), and Windows x64 Java 25. Java and PowerShell are separate installations. [PowerShell installation](https://learn.microsoft.com/en-us/powershell/scripting/install/installing-powershell-on-windows) · [Java 25 downloads](https://docs.aws.amazon.com/corretto/latest/corretto-25-ug/downloads-list.html)
