@@ -30,11 +30,11 @@ Internal milestone filenames are preserved for SHA-256 verification. Use this ta
 
 | Who you are | Download | Size | Repository Releases |
 | --- | --- | ---: | --- |
-| **Player (just want to play HD)** | **Player HD Beta** (`M3-4B2_FINAL_PLAYER_CANDIDATE.zip`) | 438 MB | [Severed-Chains-HD Releases](https://github.com/LOD-HD-Remaster/Severed-Chains-HD/releases) |
-| **New Animator (first Studio session)** | **HD Pose Studio** (`M3-4B2_FINAL_HD_POSE_STUDIO_WIN64.zip`) + **Kongol Starter Assets** (`M3-4B1_STUDIO_STARTER_ASSETS.zip`) | 59 MB + 44 MB | [HD-Pose-Studio Releases](https://github.com/LOD-HD-Remaster/HD-Pose-Studio/releases) & [LOD-HD-Assets Releases](https://github.com/LOD-HD-Remaster/LOD-HD-Assets/releases) |
+| **Player (just want to play HD)** | **LOD HD Player v0.1.2-beta** (`LOD-HD-Player-v0.1.2-beta-win64.zip`) | 438.3 MiB | [Severed-Chains-HD v0.1.2-beta](https://github.com/LOD-HD-Remaster/Severed-Chains-HD/releases/tag/v0.1.2-beta) |
+| **New Animator (first Studio session)** | **HD Pose Studio v0.1.0-beta** (`M3-4B2_FINAL_HD_POSE_STUDIO_WIN64.zip`) + **Kongol Starter Assets** (`M3-4B1_STUDIO_STARTER_ASSETS.zip`) | 59 MB + 44 MB | [HD-Pose-Studio Releases](https://github.com/LOD-HD-Remaster/HD-Pose-Studio/releases) & [LOD-HD-Assets Releases](https://github.com/LOD-HD-Remaster/LOD-HD-Assets/releases) |
 | **Full 9-Character Animator** | Add **Authoring Assets Part 1 & 2** (`M3-4B1_AUTHORING_ASSETS_01.zip`, `M3-4B1_AUTHORING_ASSETS_02.zip`) and generate battle timelines locally from your retail data | 1.64 GB + 288 MB | [LOD-HD-Assets Releases](https://github.com/LOD-HD-Remaster/LOD-HD-Assets/releases) |
 | **Academy Only (offline lessons)** | **Academy v25 Learner** (`Academy-v25-Learner.zip`, also bundled inside Studio) | 16 MB | [LOD-HD-Documentation Releases](https://github.com/LOD-HD-Remaster/LOD-HD-Documentation/releases) |
-| **Developer / Maintainer** | **Engine Source** (`M3-4B2_HELD_ENGINE_SOURCE.zip`) · **Studio Source** (`M3-4B2_HELD_STUDIO_SOURCE.zip`) | 3.3 MB / 2.3 MB | [Severed-Chains-HD](https://github.com/LOD-HD-Remaster/Severed-Chains-HD/releases) & [HD-Pose-Studio](https://github.com/LOD-HD-Remaster/HD-Pose-Studio/releases) |
+| **Developer / Maintainer** | **Player Source v0.1.2-beta** (`LOD-HD-Player-v0.1.2-beta-source.zip`) · **Studio Source v0.1.0-beta** (`M3-4B2_HELD_STUDIO_SOURCE.zip`) | 3.3 MiB / 2.3 MB | [Severed-Chains-HD](https://github.com/LOD-HD-Remaster/Severed-Chains-HD/releases/tag/v0.1.2-beta) & [HD-Pose-Studio](https://github.com/LOD-HD-Remaster/HD-Pose-Studio/releases) |
 
 ---
 
