@@ -1,3 +1,14 @@
+# HD Pose Studio v0.3-beta
+
+Published on **[HD-Pose-Studio v0.3-beta](https://github.com/LOD-HD-Remaster/HD-Pose-Studio/releases/tag/v0.3-beta)** with Interactive Academy v26 and a companion game runtime.
+
+- Import your own rigged model for **Dart only** (battle normal form or standing field form), calibrate it and replace Dart in the game, with roll back.
+- Package your corrections, safer Auto Key and draft handling, and a simpler inspector layout.
+- HD in the companion needs **[Player v0.1.0-beta](https://github.com/LOD-HD-Remaster/Severed-Chains-HD/releases/tag/v0.1.0-beta)** assets. Live Game is connected [by hand](LIVE_GAME.md).
+- Not checked: battle gameplay on this release, visual quality, an unaided run by a new user, and independent browser verification of the Academy. See [Known Limitations](KNOWN_LIMITATIONS.md).
+
+---
+
 # HD Pose Studio v0.2-beta (Studio & Native Actor Explorer Update)
 
 Published on **[HD-Pose-Studio v0.2-beta](https://github.com/LOD-HD-Remaster/HD-Pose-Studio/releases/tag/v0.2-beta)** (owner-accepted for public community beta). **No previous Studio version is required.**

@@ -1,5 +1,7 @@
 # Academy v25 practice setup
 
+> This page and its manifest describe the Academy v25 exercises of Studio v0.2-beta. Studio v0.3-beta bundles **Academy v26**, which carries its own setup guidance.
+
 Open **Help Me** in Studio or use **F1** in the relevant editing panel. The embedded Academy opens in your browser and works offline. For browser-only study, extract `Academy-v25-Learner.zip` separately and open `index.html`. The learner archive matches the version included in Studio.
 
 Start with the [Studio setup](STUDIO_FIRST_STEPS.md). Work in a new project under the app's `state` folder. Keep a clean copy of the prepared library and make checkpoints before editing. The [dependency manifest](ACADEMY_EXERCISE_DEPENDENCY_MANIFEST.csv) gives the files and setup for each desktop exercise. Where it lists a substitute, follow the exercise's process with the named substitute. Expect different poses and timing from the screenshots.
