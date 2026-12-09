@@ -4,7 +4,7 @@ Published on **[HD-Pose-Studio v0.3.1-beta](https://github.com/LOD-HD-Remaster/H
 
 - HD in the companion now uses the current **[Player v0.1.2-beta](https://github.com/LOD-HD-Remaster/Severed-Chains-HD/releases/tag/v0.1.2-beta)**. v0.3-beta asked for the superseded v0.1.0-beta, which you no longer need.
 - The companion installs beside the v0.3 one and copies your saves, packages, corrections and settings. See [First Steps](STUDIO_FIRST_STEPS.md#upgrading-from-v03-beta).
-- The companion carries third-party notices, with source for its LGPL and GPL-with-exception libraries as a separate download. Academy v26.1 updates the setup passages.
+- The companion carries third-party notices, with source for its LGPL, AGPL and GPL-with-exception libraries as a separate download. Academy v26.1 updates the setup passages.
 
 ---
 
