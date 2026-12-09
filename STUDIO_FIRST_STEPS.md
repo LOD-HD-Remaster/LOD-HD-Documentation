@@ -28,5 +28,6 @@ You need `HD-Pose-Studio-v0.3.1-beta-live-engine-win64.zip`, Windows x64 Java 25
 3. Copy `state` and `library\pose-studio\outputs` (if present) from the old Studio folder into the same places in the new one.
 4. Run the new companion's `Setup.cmd`. It copies your saves, packages, corrections and settings and only reads the old installation.
 5. In Studio, choose **File → Set Game Corrections Folder…** and the Package tab's game environment again, now in the new companion's `state` folder.
+6. For a project made with an imported character, open that character in Studio first, then the project. Opened the other way round, Studio may report that no compatible rig was found (v0.3-beta does the same).
 
 Keep the old folders until the new ones open your projects.
