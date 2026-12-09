@@ -1,8 +1,8 @@
 # Install and play on Windows
 
-> **Which ZIP do I download?** Go to **[Severed-Chains-HD v0.1.2-beta](https://github.com/LOD-HD-Remaster/Severed-Chains-HD/releases/tag/v0.1.2-beta)** and download **LOD HD Player v0.1.2-beta** (`LOD-HD-Player-v0.1.2-beta-win64.zip`, `459,631,676` bytes). You do **not** need the source ZIP or Studio ZIP just to play.  
+> **Which ZIP do I download?** Go to **[Severed-Chains-HD v0.1.2-beta](https://github.com/LOD-HD-Remaster/Severed-Chains-HD/releases/tag/v0.1.2-beta)** and download **LOD HD Player v0.1.2-beta** ([`LOD-HD-Player-v0.1.2-beta-win64.zip`](https://github.com/LOD-HD-Remaster/Severed-Chains-HD/releases/download/v0.1.2-beta/LOD-HD-Player-v0.1.2-beta-win64.zip), `459,631,676` bytes). You do **not** need the source ZIP or Studio ZIP just to play.  
 > Verify your download against `LOD-HD-Player-v0.1.2-beta-SHA256SUMS.txt` (`95707eec2234312c65a1a496366ac23e5caca595ca9454582462689355308e2f`) before running setup.  
-> To install community battle animation fixes later, see [Player Correction Activation Guide](PLAYER_CORRECTION_ACTIVATION_GUIDE.md). Standalone Player runtimes do not include HD Pose Studio authoring tools; download **[HD Pose Studio v0.2-beta](https://github.com/LOD-HD-Remaster/HD-Pose-Studio/releases/tag/v0.2-beta)** separately if you want to inspect native actors or edit supported animations.
+> To install community battle animation fixes later, see [Player Correction Activation Guide](PLAYER_CORRECTION_ACTIVATION_GUIDE.md). Standalone Player runtimes do not include HD Pose Studio authoring tools; download **[HD Pose Studio v0.3.1-beta](https://github.com/LOD-HD-Remaster/HD-Pose-Studio/releases/tag/v0.3.1-beta)** separately if you want to inspect native actors, edit supported animations, or import a custom Dart model.
 
 ## Before setup
 
