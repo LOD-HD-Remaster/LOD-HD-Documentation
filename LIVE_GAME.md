@@ -1,17 +1,17 @@
-# Live Game (`v0.3-beta`)
+# Live Game (`v0.3.1-beta`)
 
-Live Game connects Studio to the **v0.3 companion game runtime** on this computer only. The standalone Player does not offer this. Set the companion up first: [First Steps](STUDIO_FIRST_STEPS.md#companion-game-to-play-your-changes).
+Live Game connects Studio to the **v0.3.1 companion game runtime** on this computer only. The standalone Player does not offer this. Set the companion up first: [First Steps](STUDIO_FIRST_STEPS.md#companion-game-to-play-your-changes).
 
 ## Connect (by hand)
 
-Studio v0.3-beta does not find a running game by itself.
+Studio v0.3.1-beta does not find a running game by itself.
 
-1. Start `Live Game.cmd` in the companion. With a v0.1.0-beta Player configured it runs in HD; without one it runs Native.
+1. Start `Live Game.cmd` in the companion. With a v0.1.2-beta Player configured it runs in HD; without one it runs Native.
 2. In Studio set View to **Advanced**, open the **Live Game** tab and expand **Live Game diagnostics**.
 3. Paste the full path of this file into **Session file (optional)**, press Enter, then choose **Connect**:
 
 ```
-%LOCALAPPDATA%\LOD HD Studio Companion\state\.launch\live-session.json
+%LOCALAPPDATA%\LOD HD Studio Companion 0.3.1\state\.launch\live-session.json
 ```
 
 Type your real folder in place of `%LOCALAPPDATA%`. The file holds a short-lived credential; keep it private.

@@ -1,6 +1,6 @@
 # Known Limitations & Community Beta QA
 
-This is an initial **Community Beta** (Windows x64). **LOD HD Player `v0.1.2-beta`** passed simulated clean-host qualification and **HD Pose Studio `v0.3-beta`** was tested on one existing Windows x64 machine; neither was tested on an entirely fresh Windows installation. Testing across diverse Windows setups, CPUs, GPUs, and drivers is part of **Community Beta QA**.
+This is an initial **Community Beta** (Windows x64). **LOD HD Player `v0.1.2-beta`** passed simulated clean-host qualification and **HD Pose Studio `v0.3.1-beta`** was tested on one existing Windows x64 machine; neither was tested on an entirely fresh Windows installation. Testing across diverse Windows setups, CPUs, GPUs, and drivers is part of **Community Beta QA**.
 
 If you hit a setup, startup, or rendering issue, please open a bug report with your Windows build, CPU/GPU, driver version, install path, and exact steps.
 
@@ -11,10 +11,10 @@ If you hit a setup, startup, or rendering issue, please open a bug report with y
 - **Strict retail data verification:** Setup verifies an exact NTSC-U version-5 retail profile (114,307 files). Use your own 4 original NTSC-U `.bin` disc images or a separately verified version-5 extraction.
 - **Native rollback:** Launching `Play Native.cmd` always restores unmodified native PS1 models and ignores all user animation corrections.
 
-## HD Pose Studio (`v0.3-beta`)
+## HD Pose Studio (`v0.3.1-beta`)
 
 - New character import and in-game replacement are for **Dart only**.
-- HD in the companion needs **[Player v0.1.0-beta](https://github.com/LOD-HD-Remaster/Severed-Chains-HD/releases/tag/v0.1.0-beta)**; later Player asset files are not accepted.
+- HD in the companion needs **[Player v0.1.2-beta](https://github.com/LOD-HD-Remaster/Severed-Chains-HD/releases/tag/v0.1.2-beta)** assets.
 - Studio does not find a running game by itself; connect [by hand](LIVE_GAME.md).
 - Extract the Studio Starter Assets before the first launch. Install into a plain (ASCII) path.
 - Native previews approximate PS1 rendering. Shana and Miranda support body-joint corrections only.
@@ -30,7 +30,7 @@ Not checked:
 - Battle gameplay was not rerun for this release.
 - Visual quality of replacement models and corrections has not been formally accepted.
 - No unaided run by a new user, covering import, battle and field, has been recorded.
-- Academy v26 content was accepted at a provisional 94.75/100. Its offline browser checks were run only by the agent that built it; **no independent browser verification** was done. Some lessons show earlier screenshots, and the Albert Harpoon live-preview exercise was not repeated with this companion.
+- Academy v26.1 changes only the setup and version passages of v26. The v26 content was accepted at a provisional 94.75/100. Its offline browser checks were run only by the agent that built it; **no independent browser verification** was done. Some lessons show earlier screenshots, and the Albert Harpoon live-preview exercise was not repeated with this companion.
 - The Academy names application build `f4ea92249`. The released Studio contains that same application JAR; only packaging, version number and documents changed afterwards.
 - One Windows file-symlink protection case could not be exercised on the test machine.
 - The app is not code-signed and was tested on one machine.
